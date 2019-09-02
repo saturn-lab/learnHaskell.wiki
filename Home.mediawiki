@@ -1,0 +1,41 @@
+Welcome to the learnHaskell wiki!
+
+Haskell编程语言
+
+=简介=
+
+函数式编程
+
+[[Lambda演算]]
+
+=学习课程=
+
+UPenn: [https://www.seas.upenn.edu/~cis194/spring13/ CIS-194: Introduction to Haskell (Spring 2013)]
+
+Princeton: [http://www.cs.princeton.edu/~dpw/cos441-11/index.html CS-441: Programming Languages (Fall 2011)]
+
+Stanford: [http://www.scs.stanford.edu/16wi-cs240h/ functional systems in Haskell]
+
+=教程=
+
+[http://book.realworldhaskell.org/ Real_World_Haskell]
+
+[https://rwh.readthedocs.io Real_World_Haskell-中文版]
+
+[https://crypto.stanford.edu/~blynn/haskell/ Haskell Fan Site]
+
+=安装=
+
+GHC (the compiler), and build tools (primarily Cabal and Stack) are installed globally on your system
+
+ http://hackage.haskell.org/platform
+
+ https://www.haskell.org/downloads/
+
+Cabal haskell包管理器
+
+比如:
+
+ cabal install HUnit
+
+Stack (Build Tool)
