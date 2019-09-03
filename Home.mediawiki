@@ -10,9 +10,9 @@ Haskell编程语言是函数式编程语言的代表。
 
 =学习课程=
 
-UPenn: [https://www.seas.upenn.edu/~cis194/spring13/ CIS-194: Introduction to Haskell (Spring 2013)]
-
 Princeton: [http://www.cs.princeton.edu/~dpw/cos441-11/index.html CS-441: Programming Languages (Fall 2011)]
+
+UPenn: [https://www.seas.upenn.edu/~cis194/spring13/ CIS-194: Introduction to Haskell (Spring 2013)]
 
 Stanford: [http://www.scs.stanford.edu/16wi-cs240h/ functional systems in Haskell]
 
