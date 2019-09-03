@@ -4,9 +4,9 @@ Haskell编程语言
 
 =简介=
 
-函数式编程
+函数式编程（functional programming）源自1932年由Alonzo Church提出的[[Lambda演算]]。
 
-[[Lambda演算]]
+Haskell编程语言是函数式编程语言的代表。
 
 =学习课程=
 
