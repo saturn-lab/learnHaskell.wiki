@@ -24,6 +24,8 @@ Stanford: [http://www.scs.stanford.edu/16wi-cs240h/ functional systems in Haskel
 
 [https://crypto.stanford.edu/~blynn/haskell/ Haskell Fan Site]
 
+[http://www.cs.ox.ac.uk/publications/books/functional/ Thinking Functionally with Haskell]
+
 =安装=
 
 GHC (the compiler), and build tools (primarily Cabal and Stack) are installed globally on your system
