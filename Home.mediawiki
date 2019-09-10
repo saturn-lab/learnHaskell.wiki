@@ -24,7 +24,8 @@ Stanford: [http://www.scs.stanford.edu/16wi-cs240h/ functional systems in Haskel
 
 [https://crypto.stanford.edu/~blynn/haskell/ Haskell Fan Site]
 
-[http://www.cs.ox.ac.uk/publications/books/functional/ Thinking Functionally with Haskell]
+[http://www.cs.ox.ac.uk/publications/books/functional/ Thinking Functionally with Haskell] 
+[https://github.com/derekmcloughlin/pearls pearls_fp_haskell_code]
 
 =安装=
 
